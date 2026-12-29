@@ -24,3 +24,4 @@ npm run build
 ## Note sur le catalogue
 
 Les six produits de démonstration sont présents pour que le projet fonctionne immédiatement. Comparez les prix, les stocks et les identifiants avec le catalogue exact fourni par votre enseignant si celui-ci est différent.
+La gestion du panier permet d'ajouter et de retirer des produits du panier.
