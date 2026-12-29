@@ -1,5 +1,26 @@
 # Mini-boutique React
 
+Mini-boutique réalisée avec React, TypeScript, HTML et CSS dans le cadre de l’Atelier 2.
+
+Installation et lancement
+
+npm install
+npm run dev
+
+Vérification
+
+npm run build
+
+Comparaison avec l’Atelier 1
+
+1. Dans l’Atelier 1, les fonctions afficherPanier() et afficherCatalogue() étaient appelées pour actualiser l’affichage après les changements. Dans l’Atelier 2, React met automatiquement l’interface à jour lorsque l’état change.
+2. Les fichiers types.ts, catalogue.ts, outils.ts et panier.ts sont conservés sans modification. Ils contiennent les types, les données et les fonctions de calcul indépendantes de l’affichage.
+3. Un avantage de React est la mise à jour automatique de l’interface. Une difficulté rencontrée est la compréhension des composants, des props et de la gestion de l’état.
+
+Gestion du panier
+
+Le panier permet d’ajouter et de retirer des produits. Le total et le nombre d’articles sont calculés automatiquement.
+
 Mini-boutique réalisée avec React, TypeScript, HTML et CSS dans le cadre de l'Atelier 2.
 
 ## Installation et lancement
